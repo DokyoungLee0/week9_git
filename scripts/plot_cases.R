@@ -28,3 +28,8 @@ p2 <- ggplot(one_district2, aes(x = week_start, y = cases)) +
   labs(title = "Weekly malaria cases in Tendaji") +
   theme_minimal()
 print(p2)
+
+# save the figure and the numbers behind it
+dir.create("outputs", showWarnings = FALSE)
+ggsave("outputs/cases_tendaji.png", p, width = 8, height = 4)
+write.csv(one_district2, "outputs/cases_tendaji.csv", row.names = FALSE)
