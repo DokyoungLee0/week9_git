@@ -1,6 +1,6 @@
 # week9_git
 
-Plots weekly malaria cases in districts of Amani
+Plots weekly malaria cases in districts of Amani -> a bar chart
 - Lusenga
 - Tendaji
 
