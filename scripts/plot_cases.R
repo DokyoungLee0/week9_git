@@ -19,3 +19,10 @@ p <- ggplot(one_district, aes(x = week_start, y = cases)) +
   geom_line() +
   labs(title = "Weekly malaria cases in Lusenga")
 print(p)
+
+# choosing Tendaji
+one_district2 <- testing_weekly[testing_weekly$district == "Tendaji", ]
+p2 <- ggplot(one_district2, aes(x = week_start, y = cases)) +
+  geom_line() +
+  labs(title = "Weekly malaria cases in Tendaji")
+print(p2)
