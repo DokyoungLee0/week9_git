@@ -1,0 +1,20 @@
+# plot_cases.R
+#
+# Week 9: a small script to practise Git on. It plots the weekly number of
+# malaria cases in one district of Amani, 2020-2024.
+#
+# Inputs:
+#   - testing_weekly, from the RCodingSupport package
+#
+# ------------------------------------------------------------------
+
+library(RCodingSupport)
+library(ggplot2)
+
+# keep the weeks for one district
+one_district <- testing_weekly[testing_weekly$district == "Lusenga", ]
+
+# weekly cases over time
+p <- ggplot(one_district, aes(x = week_start, y = cases)) +
+  geom_line()
+print(p)
